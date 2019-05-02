@@ -22,5 +22,5 @@ function findLIS(array $sequence) {
         }
     }
 
-    return max($max);
+    return max($lis);
 }
