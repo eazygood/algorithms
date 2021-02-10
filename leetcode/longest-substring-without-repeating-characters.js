@@ -1,21 +1,30 @@
-let s = 'abcabcbb';
-s = 'pwwkew';
+let s = 'abcabcbb'; // abc
+s = 'bbbbb' // b
+s = 'pwwkew'; // wke
+s = 'dvdf'; // wke
 
+
+// Given a string s, find the length of the longest substring without repeating characters.
 const lengthOfLongestSubstring = (s) => {
 	if (s.length === 0) {
 		return 0;
 	}
 
-	const splitted = s.split('');
-	const chars = [];
-	const sequences = [];
+	let maxLen = 0;
+	let current = new Set;
 
-	let i = 0;
-	let next = 1;
-	let lastCheckedLetter = splitted[0];
+	for (const character of s) {
+		if (current.has(character)) {
+			const substr = [...current];
 
-	while (i < splitted.length) {
+			maxLen = Math.max(maxLen, substr.length);
+			current = new Set(substr.slice(substr.indexOf(character) + 1))
+		}
+
+		current.add(character);
 	}
+
+	return Math.max(maxLen, current.size)
 }
 
 
