@@ -14,8 +14,9 @@ import (
 	"strings"
 )
 
-// var boxesInput string = "101011"
-var boxesInput string = "110"
+var boxesInput string = "001011"
+
+// var boxesInput string = "110"
 
 // Output: [11,8,5,4,3,4]
 
