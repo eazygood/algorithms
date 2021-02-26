@@ -65,12 +65,10 @@ func middleNode(head *ListNode) *ListNode {
 	}
 
 	return output.Next
-
 }
 
 func main() {
 	// output [3,4,5]
-	// output [1,2,3,4,5,6]
 
 	list := &ListNode{1, nil}
 	list.Insert(2)

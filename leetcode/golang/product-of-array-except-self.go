@@ -16,8 +16,6 @@ Could you solve it with constant space complexity? (The output array does not co
 
 package main
 
-import "fmt"
-
 var input []int = []int{1, 2, 3, 4}
 
 func productExceptSelf(nums []int) []int {
