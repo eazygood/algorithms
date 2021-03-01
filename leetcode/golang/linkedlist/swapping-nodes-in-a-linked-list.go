@@ -57,17 +57,7 @@ func swapNodes(head *ListNode, k int) *ListNode {
 }
 
 func main() {
-	/*
-		input:
-		[0,1,2,3,4,5]
-		3
-		4
-		[1000000,1000001,1000002]
-
-		output:
-		[0,1,2,1000000,1000001,1000002,5]
-	*/
-
+	// output [1,4,3,2,5]
 	// swap 2
 	// list1 := &ListNode{1, nil}
 	// list1.Insert(2)
@@ -75,14 +65,12 @@ func main() {
 	// list1.Insert(4)
 	// list1.Insert(5)
 
+	// output [2,1]
 	// swap 1
 	// list1 := &ListNode{1, nil}
 	// list1.Insert(2)
 
-	// swap 1
-	// list1 := &ListNode{1, nil}
-	// list1.Insert(2)
-
+	// output [90,100]
 	// swap 2
 	list1 := &ListNode{100, nil}
 	list1.Insert(90)
