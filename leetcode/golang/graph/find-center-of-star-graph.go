@@ -1,7 +1,6 @@
 package main
 
 func findCenter(edges [][]int) int {
-
 	centerOne := edges[0][0]
 	centerTwo := edges[0][1]
 
