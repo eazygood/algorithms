@@ -34,7 +34,6 @@ function checkFrequency(str) {
     }
   }
   
-  
   let before;
   let diff;
 
