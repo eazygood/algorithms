@@ -2,7 +2,31 @@
  * @param {number[][]} grid
  * @return {number}
  */
-const minPathSum = function (grid) {
+const minPathSum = function(grid,row = 0, col = 0, memo = {}) {
+	const pos = row + ',' + col;
+
+	if (row === grid.length || col === grid[0].length) {
+		return Infinity
+	}
+
+	if (row === grid.length - 1 && col === grid[0].length - 1) {
+		return grid[row][col]
+	}
+
+	if (pos in memo) {
+		return memo[pos]
+	}
+
+	const down = minPathSum(grid, row + 1, col, memo);
+	const right = minPathSum(grid, row, col + 1, memo);
+
+	memo[pos] = grid[row][col] + Math.min(down, right)
+
+	return memo[pos];
+  
+};
+
+const minPathSum2 = function (grid) {
 	const row = grid.length;
 
 	if (row < 1) {
