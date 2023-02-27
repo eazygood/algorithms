@@ -9,7 +9,7 @@ import "fmt"
  *     Next *ListNode
  * }
  */
-func isPalindrome(head *ListNode) bool {
+func isPalindrome1(head *ListNode) bool {
 	node := head
 	data := []int{}
 	for node != nil {
@@ -57,6 +57,50 @@ func isPalindrome2(head *ListNode) bool {
 	}
 
 	return nonzeros == 0 || nonzeros == 1
+}
+
+func isPalindrome(head *ListNode) bool {
+	slow := head
+	fast := head
+
+	// set from middle eg. 1,2,2,1 => 2,1
+	for fast != nil && fast.Next != nil {
+		slow = slow.Next
+		fast = fast.Next.Next
+	}
+
+	// reverse slow  eg. 2,1 => 1,2
+	slow = reverse(slow)
+
+	// compare
+	// iteration eg. 1,2,2,1
+	// 1 iter. 1 == 1 => true
+	// 2 iter. 2 == 2 => true
+	// slow has 2 values so result is true
+	for slow != nil {
+
+		if head.Val != slow.Val {
+			return false
+		}
+
+		head = head.Next
+		slow = slow.Next
+	}
+
+	return true
+}
+
+func reverse(node *ListNode) *ListNode {
+	var prev *ListNode
+
+	for node != nil {
+		tmp := node.Next
+		node.Next = prev
+		prev = node
+		node = tmp
+	}
+
+	return prev
 }
 
 func main() {

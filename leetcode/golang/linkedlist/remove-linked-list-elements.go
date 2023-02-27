@@ -47,6 +47,44 @@ func removeElements(head *ListNode, val int) *ListNode {
 	return output.Next
 }
 
+func removeElements2(head *ListNode, val int) *ListNode {
+	dummy := head
+	prev, curr := dummy, head
+
+	for curr != nil {
+		if dummy.Val == val {
+			dummy = dummy.Next
+		}
+
+		next := curr.Next
+
+		if curr.Val == val {
+			prev.Next = next
+		} else {
+			prev = curr
+		}
+
+		curr = next
+	}
+
+	return dummy
+}
+
+func removeElements3(head *ListNode, val int) *ListNode {
+	if head == nil {
+		return nil
+	}
+
+	next := removeElements(head.Next, val)
+	if head.Val == val {
+		return next
+	}
+
+	head.Next = next
+
+	return head
+}
+
 func main() {
 	list := &ListNode{1, nil}
 	list.Insert(1)

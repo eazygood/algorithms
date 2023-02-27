@@ -55,6 +55,28 @@ const maxDepth = function(root) {
     return depth;
 };
 
+const maxDepth3 = function(root) {
+    let res = 0;
+    const dfs = (node, depth) => {
+        if (!node) {
+            return depth;
+        }
+
+        depth += 1;
+
+        res = Math.max(res, depth);
+
+        dfs(node.left, depth);
+        dfs(node.right, depth);
+
+        return depth;
+    }
+
+    dfs(root, 0)
+
+    return res;
+};
+
 
 /*
 Input: root = [3,9,20,null,null,15,7]
