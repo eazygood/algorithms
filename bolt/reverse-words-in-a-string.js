@@ -4,22 +4,26 @@
  */
 const reverseWords = function(s) {
     return s.split(' ').filter(w => w !== '').reverse().join(' ')
-    // let left =0;
-    // let right = s.length-1;
-
-    // while (right > left) {
-
-    //     const tmp = s[left];
-    //     s[left] = s[right]
-    //     s[right] = tmp;
-
-    //     // console.log(s[right]);
-
-    //     left++;
-    //     right--;
-    // }
-
-    // // console.log(s);
-
-    // return s.join(' ');
+   
 };
+
+const reverseWords2 = function(s) {
+	const ret = [];
+	let word = [];
+
+	for (let i = 0; i < s.length; i++) {
+		if (s.charAt(i) === ' ') {
+			//found space
+			word.length > 0 && ret.unshift(word.join(''))
+			// reset the current word
+			word = [];
+		} else {
+			word.push(s.charAt(i));
+		}
+	}
+
+	// if there is current word exists, add it in front
+	word.length > 0 && ret.unshift(word.join(''));
+
+	return ret.join(' ');
+}
