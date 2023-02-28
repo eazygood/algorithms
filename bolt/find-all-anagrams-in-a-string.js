@@ -46,7 +46,7 @@ const findAnagrams = function(s, p) {
  * @param {string} p
  * @return {number[]}
  */
-const findAnagrams = function(s, p) {
+const findAnagrams3 = function(s, p) {
     let map = {};
 
     for (let c of p) {
