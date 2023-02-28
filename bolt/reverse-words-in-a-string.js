@@ -3,8 +3,7 @@
  * @return {string}
  */
 const reverseWords = function(s) {
-    return s.split(' ').filter(w => w !== '').reverse().join(' ')
-   
+    return s.split(' ').filter(w => w !== '').reverse().join(' ');
 };
 
 const reverseWords2 = function(s) {
