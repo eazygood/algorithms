@@ -8,3 +8,6 @@ Check if All Characters Have Equal Number of Occurrences https://leetcode.com/pr
 
 Make Number of Distinct Characters Equal https://leetcode.com/problems/make-number-of-distinct-characters-equal/description/
 The Number of the Smallest Unoccupied Chair https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/description/
+
+
+Best buy and sell stocks https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/solutions/1326824/complete-explanation-of-the-buy-and-sell-stock-problems-using-dp/
