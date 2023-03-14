@@ -26,9 +26,8 @@ const maxProfit2 = function(prices) {
     }
 
     let buy1 = -Infinity;
-    let buy2 = -Infinity;
-
     let profit = 0;
+    let buy2 = -Infinity;
     let totalProfit = 0;
 
     for (let price of prices) {
