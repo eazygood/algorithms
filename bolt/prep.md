@@ -5,6 +5,10 @@ Check if All Characters Have Equal Number of Occurrences https://leetcode.com/pr
 209. Minimum Size Subarray Sum https://leetcode.com/problems/minimum-size-subarray-sum/
 64. Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/
 151. Reverse Words in a String https://leetcode.com/problems/reverse-words-in-a-string/description/
+560. Subarray Sum Equals K https://leetcode.com/problems/subarray-sum-equals-k/
+
+System designs 
+https://leetcode.com/discuss/interview-experience/3279975/BOLT-Interview-REJECT/1830160
 
 Make Number of Distinct Characters Equal https://leetcode.com/problems/make-number-of-distinct-characters-equal/description/
 The Number of the Smallest Unoccupied Chair https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/description/

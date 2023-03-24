@@ -9,7 +9,7 @@ When to use task scheduler?
 - Single OS based node: efficient allocate resources, isnt sufficient if there are billions of tasks
 - Cloud computing services: where there are many distributed resources and various tasks from multiple tenants.
 - Large distributed systems: in system, many tasks runs in the background against a single request by a user. Handles billions of tasks and schedules them in parallel.
-  
+
 Functional requirements:
 1. Submit tasks: the system allow users to submit tasks for execution
 2. Remove task: the system should allow user to cancel submitted task

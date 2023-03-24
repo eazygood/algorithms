@@ -1,4 +1,48 @@
 
+// Time: O(n)
+// Space: O(n)
+const subarraySum = function(nums, k) {
+    const map = new Map();
+    let currentSum = 0;
+    let res = 0;
+    // map.set(0, 1);
+
+    for (let num of nums) {
+        currentSum += num
+
+        if (currentSum === k) {
+            res += 1;
+        }
+
+        if (map.has(currentSum - k)) {
+            res += map.get(currentSum - k);
+        }
+
+
+        map.set(currentSum, map.has(currentSum) ? map.get(currentSum) + 1 : 1);
+    }
+
+    return res;
+}
+const subarraySum2 = function(nums, k) {
+    const map = new Map();
+    let currentSum = 0;
+    let res = 0;
+    map.set(0, 1);
+
+    for (let num of nums) {
+        currentSum += num
+
+        if (map.has(currentSum - k)) {
+            res += map.get(currentSum - k);
+        }
+
+        map.set(currentSum, map.has(currentSum) ? map.get(currentSum) + 1 : 1);
+    }
+
+    return res;
+}
+
 const runRecursively = (nums, k, startIndex, endIndex, res) => {
 	let sum = 0;
 	let sum2 = 0;
@@ -27,7 +71,7 @@ const runRecursively = (nums, k, startIndex, endIndex, res) => {
 
 	return res;
 }
-const subarraySum = function(nums, k) {
+const subarraySum3 = function(nums, k) {
 
 	// fast O(n)
 	const map = new Map();
