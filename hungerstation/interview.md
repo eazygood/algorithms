@@ -90,3 +90,12 @@ We have a big table with billions of records. We want to add an index to an exis
 
 Interview Questions
 How would design a crawler
+
+Application
+I applied through a recruiter. I interviewed at HungerStation (Dubai) in Mar 2023
+
+Interview
+First: HR call Second: Pair Programming w/ another Senior Engineer Third: System Design w/ Engineering Manager After the third interview, they inform me that I didn't pass. Even though in the third interview there was good topics to discuss, I found the interviewers less interested in challenge your design, and more interested in say that you wrong.
+
+Interview Questions
+First: HR call It was very straight-forward, they asked about experiences, expectations, etc. Second: Pair Programming w/ another Senior Engineer - Analyze a database query; - Implement a payment service (given a basic structure); - General questions about design patterns Third: System Design w/ Engineering Manager In the first half of the interview, I got some questions about what and how to decide to move a monolith to microservices. After that, it went step by step in the migration execution. The second half the interview, it was to draw an Uber, more specific the feature of open a home screen and show the drivers around.
